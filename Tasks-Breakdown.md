@@ -24,4 +24,7 @@
       - Pull only Disasters and Shelters. Replace old with new on local.
 
 
+Images to be used from:
+ https://www.sendspace.com/filegroup/VQ9xXmb39zsgrWiTE63Uuxa4qoMCoMxTORV9Y63o2QU
+Photographer’s credit should be Mikel Flamm/Habitat for Humanity International.
 
