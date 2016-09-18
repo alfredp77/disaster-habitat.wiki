@@ -16,12 +16,12 @@
   - Screen to list Disasters - navigation to Shelter & Assessment.
   - Screen to list Shelters - with Add function.
   - Screen to list Assessments - with Add function.
-- Screen to Add/Edit Shelter attributes (Stored locally).
-- Screen to Add/Edit Assessment attributes (Stored locally).
-- Sync function:
-    - Should check for connection. 
-    - Should prompt for EmpId. 
-    - Pull only Disasters and Shelters. Replace old with new on local.
+  - Screen to Add/Edit Shelter attributes (Stored locally).
+  - Screen to Add/Edit Assessment attributes (Stored locally).
+  - Sync function:
+      - Should check for connection. 
+      - Should prompt for EmpId. 
+      - Pull only Disasters and Shelters. Replace old with new on local.
 
 
 
