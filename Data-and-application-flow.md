@@ -1,3 +1,5 @@
+## Components
+
 ### Web App (or Backendless)
 - Add Users masterlist with Active flag
 - Add Shelter masterlist with default attributes [Name, Location, Contact Number, Contact person, VerifiedOn]. Verified flag should be True (or have a VerifiedOn DateTime column that can be used instead of a flag).
@@ -34,3 +36,16 @@
           - Cannot add new Attributes.
           - Can Add new Shelter (Unverified. VerifiedOn = DateTime.MaxValue).
     - Associate the date with Assessment on local Save.
+
+
+## Flow
+    - Admin to setup Users (Web)
+    - Admin to Add/Edit list of Shelters before incident (Web)
+    - Admin to Add/Edit Disaster Incident (Web)
+    - Staff with mobile syncs data before going on field (Mobile)
+    - Staff selects disaster if available (Mobile)
+    - Staff links shelter to a disaster.. Can edit default values… can suggest new shelters (Mobile)
+    - Staff provides assessment details for disaster (Mobile)
+    - Staff returns within network coverage and is able to sync data (Mobile)
+    - Admin gets an email indicating new data available (Email - Backendless)
+    - Admin able to pull CSV reports for disaster (Web)
