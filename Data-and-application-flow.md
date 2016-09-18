@@ -1,12 +1,12 @@
-* Web App (or Backendless)
+### Web App (or Backendless)
 - Add Users masterlist with Active flag
 - Add Shelter masterlist with default attributes [Name, Location, Contact Number, Contact person, VerifiedOn]. Verified flag should be True (or have a VerifiedOn DateTime column that can be used instead of a flag).
-- Add Disaster with key details [Name, Date, Status, Impacted Location(s)]. Status drives the sync decision.
+- Add Disaster with key details [Name, Date, Status, Impacted Location(s), Assessment Location(s)]. Status drives the sync decision.
 - Edit + Delete Assessments. Cannot Add new (?)
 - CRUD on Attributes (Key-value pairs) that can be shared between Shelters and Assessments
 - Ability to have a detailed view of a Disaster incident (with associated Assessments and Shelter data)
 
-* Mobile App
+### Mobile App
 - Sync on start. 
     - Check connectivity. Below steps only if connection is available.
     - Prompt for UserId. 
