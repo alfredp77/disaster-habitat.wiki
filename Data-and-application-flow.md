@@ -44,7 +44,7 @@
     - Admin to Add/Edit Disaster Incident (Web)
     - Staff with mobile syncs data before going on field (Mobile)
     - Staff selects disaster if available (Mobile)
-    - Staff links shelter to a disaster.. Can edit default values… can suggest new shelters (Mobile)
+    - Staff links shelter to a disaster. Can edit default values and can suggest new shelters (Mobile)
     - Staff provides assessment details for disaster (Mobile)
     - Staff returns within network coverage and is able to sync data (Mobile)
     - Admin gets an email indicating new data available (Email - Backendless)
